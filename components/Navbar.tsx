@@ -60,12 +60,12 @@ export function Navbar() {
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-2.5">
         <Link href="/" className="group flex items-center gap-2.5">
           <img
-            src="/assets/logo.jpg"
-            alt="OrviaLimit Logo"
+            src="/logo.png"
+            alt="Pure Rupee Logo"
             className="h-10 w-10 rounded-xl object-cover shadow-sm transition-transform duration-300 group-hover:scale-105"
           />
           <span className="bg-gradient-to-r from-[#5B21B6] via-[#7C3AED] to-[#EC4899] bg-clip-text text-xl font-extrabold tracking-tight text-transparent dark:from-[#5EEAD4] dark:to-[#38BDF8]">
-            OrviaLimit
+            Pure Rupee
           </span>
         </Link>
 

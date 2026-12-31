@@ -10,7 +10,7 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: 'OrviaLimit — Instant Credit & EMI Platform',
+  title: 'Pure Rupee — Instant Credit & EMI Platform',
   description: 'Full-stack FinTech credit limit, EMI planner, repayment tracker, and admin console.',
 };
 
